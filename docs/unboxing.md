@@ -86,6 +86,8 @@ Lift each part out by its finger notch. Keep the box and foam: they repack the k
   shot as for the base (see the [BOM](BOM.md)), and screw the lid on.
 * Set the cup on the Stopper, on its magnets, to add weight to the tool column. Lift it off to
   remove it.
+* With the weight cup on the vertical stop (even empty), or when you press down on the tool, draw the
+  arm in from full extension first.
 
 ### Step 7: Check
 

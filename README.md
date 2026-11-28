@@ -51,6 +51,8 @@ Steady Hand Tool is a manual SMD (Surface Mount Device) assembly stabilizer desi
 * **Compatibility:** Designed to support a pair of specialized reverse tweezers optimized for 0805-size components and smaller.
 
 > [!TIP]
+> **Got the kit?** Start with [From the Box](https://github.com/halfmarble/SteadyHandTool/blob/main/docs/unboxing.md).
+>
 > **Looking to build it?** Check out our [Assembly Guide](https://github.com/halfmarble/SteadyHandTool/blob/main/docs/assembly-guide.md) for step-by-step instructions.
 
 ## 📂 Repository Structure

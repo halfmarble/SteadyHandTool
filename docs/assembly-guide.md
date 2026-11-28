@@ -1,5 +1,7 @@
 # Steady Hand Tool Assembly Guide - Part 1
 
+> **Bought the kit?** Start with [From the Box](unboxing.md). This guide is for building from printed parts.
+
 This assembly guide is based on the [Steady Hand Tool DIY Part 1](https://www.youtube.com/watch?v=_OBHK19EvW4) video tutorial.
 
 **Estimated Time:** 30 Minutes

@@ -29,7 +29,7 @@ assembled in sub-assemblies. If you are building the tool from printed parts, us
 - [ ] Tweezers, with the tip cap on
 - [ ] Fastener bag, with spares: 2 M3x16 bolts, 2 M3x8 bolts, 4 M3 nuts
 - [ ] 2.5 mm hex key
-- [ ] Thank-you note and magnet safety card. The card's back has a QR code that writes to feedback@halfmarble.com
+- [ ] Unboxing card, thank-you note and magnet safety card, in the pouch on the outside of the box. The unboxing card's back has a QR code that writes to feedback@halfmarble.com
 
 Lift each part out by its finger notch. Keep the box and foam: they repack the kit.
 

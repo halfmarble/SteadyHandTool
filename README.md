@@ -85,14 +85,14 @@ steady-hand-tool/
 | Part | Status | Notes |
 | :--- | :--- | :--- |
 | `Pillar.stl` | ✅ Published | Upright strut — carries the pivot pins the arm swings on |
-| `Spacer.stl` | ✅ Published | The "fat" spacer — ⌀10.8 body on a ⌀8 spigot. One per bearing set (14 sets) |
-| `SpacerSmall.stl` | ✅ Published | The "thin" spacer, same three diameters. One per bearing set |
-| `Stopper.stl` | ✅ Published | Split clamp collar for an 8 mm rod, M3 cross screw |
-| `Aligner.stl` | ✅ Published | Horizontal stop |
+| `SpacerFat.stl` | ✅ Published | The "fat" spacer — ⌀10.8 body on a ⌀8 spigot. One per bearing set (14 sets) |
+| `SpacerThin.stl` | ✅ Published | The "thin" spacer, same three diameters. One per bearing set |
+| `StopperV.stl` | ✅ Published | Split clamp collar for an 8 mm rod, M3 cross screw |
+| `AlignerH.stl` | ✅ Published | Horizontal stop |
 | `InterfaceRing.stl` | ✅ Published | The ring that interfaces with the tool head, with a knurled band round its neck, a knurled rim and a plain curved flare under the rim (assembly guide, Step 11) |
-| `PlateSteadyHandTool.stl` | ✅ Published | Name plate (Optional Step 13) |
-| `PlateHalfLogoMarble.stl` | ✅ Published | Logo plate (Optional Step 13) |
-| `InterfaceTweezers.stl`, `InterfaceManualVacuumPen.stl`, `InterfaceTemplate.stl` | ✅ Published | Tool heads. `InterfaceTemplate` is the blank to start your own from |
+| `Plate_STEADY_HAND_TOOL.stl` | ✅ Published | Name plate (Optional Step 13) |
+| `Plate_HALFMARBLE_logo.stl` | ✅ Published | Logo plate (Optional Step 13) |
+| `InterfaceTweezers.stl`, `InterfaceVacuumPen.stl`, `InterfaceTemplate.stl` | ✅ Published | Tool heads. `InterfaceTemplate` is the blank to start your own from |
 | `MagnetPusherNBody.stl` and its two letters, `MagnetPusherSBody.stl` and its two letters, `MagnetPusherSleeve.stl` | ✅ Published | The two magnet pushers, N and S, and a tip sleeve for each: they seat each magnet with the right pole facing out ([magnets guide](docs/magnets.md)) |
 | `MagnetCouponMouthUp.stl`, `MagnetCouponMouthDown.stl` | ✅ Published | The two magnet coupons: print them first to check that your printer makes magnet seats that grip ([how to read them](docs/magnets.md#1-dial-in-your-printer-first-the-two-magnet-coupons)) |
 | `MagnetRigPuck.stl`, `MagnetRigPusher.stl`, `MagnetRigCap.stl` | ✅ Published | The magnet rig: an optional guide for seating the base's tool-pocket magnets, not yet used on a printed base ([how to use it](docs/magnets.md#9-the-magnet-rig-the-bases-tool-pockets-guided)) |

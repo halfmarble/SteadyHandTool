@@ -23,8 +23,8 @@ assembled in sub-assemblies. If you are building the tool from printed parts, us
 - [ ] Grip ring (interface ring)
 - [ ] Tweezers head
 - [ ] Weight cups, 2, empty, lids on
-- [ ] Aligner (horizontal stop)
-- [ ] Stopper (vertical stop)
+- [ ] AlignerH (horizontal stop)
+- [ ] StopperV (vertical stop)
 - [ ] Rods, 4, all the same (300 mm long, 8 mm)
 - [ ] Tweezers, with the tip cap on
 - [ ] Fastener bag, with spares: 2 M3x16 bolts, 2 M3x8 bolts, 4 M3 nuts
@@ -52,23 +52,23 @@ Lift each part out by its finger notch. Keep the box and foam: they repack the k
 
 ### Step 3: The arm
 
-![Fig. U3, the arm: two rods, the horizontal cage pair, the vertical cage and the Aligner](illustrations/fig_u3_arm.png)
+![Fig. U3, the arm: two rods, the horizontal cage pair, the vertical cage and the AlignerH](illustrations/fig_u3_arm.png)
 
 * Slide two rods through the horizontal cage pair's bearings.
 * Hold the vertical cage with its bottom plate, the one with 6 magnets, facing down: it faces the
   grip ring in step 4.
 * Slide the rods' far ends into the vertical cage, between its groove plates. Tighten the vertical
   cage's 3 clamp bolts with the 2.5 mm key.
-* Slide the Aligner (horizontal stop) over the rods' near ends, its outer face flush with the rod
+* Slide the AlignerH (horizontal stop) over the rods' near ends, its outer face flush with the rod
   ends. Tighten its 2 bolts.
 * The rods still slide through the horizontal cage pair: that is the arm's reach.
 
 ### Step 4: The tool column
 
-![Fig. U4, the tool column: tool rod, Stopper, grip ring, tweezers head and tweezers](illustrations/fig_u4_tool.png)
+![Fig. U4, the tool column: tool rod, StopperV, grip ring, tweezers head and tweezers](illustrations/fig_u4_tool.png)
 
 * Pass the last rod down through the vertical cage's bearings.
-* Fit the Stopper (vertical stop) on the rod's top end and tighten its 1 bolt. Do this first, so the
+* Fit the StopperV (vertical stop) on the rod's top end and tighten its 1 bolt. Do this first, so the
   rod cannot drop through the cage.
 * Slide the grip ring (interface ring) onto the rod's lower end until the rod runs right through it and its end
   is flush with the ring's bottom face, and tighten its 2 bolts. The rod must not stand proud of that
@@ -84,7 +84,7 @@ Lift each part out by its finger notch. Keep the box and foam: they repack the k
 
 * Both cups come empty. Fill a cup to the weight you want, read on the scale on its side, with steel
   shot as for the base (see the [BOM](BOM.md)), and screw the lid on.
-* Set the cup on the Stopper, on its magnets, to add weight to the tool column. Lift it off to
+* Set the cup on the StopperV, on its magnets, to add weight to the tool column. Lift it off to
   remove it.
 * With the weight cup on the vertical stop (even empty), or when you press down on the tool, draw the
   arm in from full extension first.

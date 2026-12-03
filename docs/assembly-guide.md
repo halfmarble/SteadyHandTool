@@ -32,10 +32,10 @@ Buy a couple of spares of each. They are small, they cost cents, and one will fi
 
 ### Step 1: Base
 
-* **Parts:** 1x M3x16 bolt and 1x M3 nut, for the rod clamp inside the **BaseCup**. The printed
-  base is two parts, the BaseCup and the screw-in **BaseTop** (see the [print list](print.md)).
-  Push the vertical mast into the BaseCup's socket and tighten the clamp on it, then pour the shot
-  into the open BaseCup. Clear any shot off the clamp's top and the BaseCup's thread before you
+* **Parts:** 1x M3x16 bolt and 1x M3 nut, for the rod clamp inside the **BaseBottom**. The printed
+  base is two parts, the BaseBottom and the screw-in **BaseTop** (see the [print list](print.md)).
+  Push the vertical mast into the BaseBottom's socket and tighten the clamp on it, then pour the shot
+  into the open BaseBottom. Clear any shot off the clamp's top and the BaseBottom's thread before you
   screw the BaseTop on.
 * **The mast is clamped in, and the BaseTop is off, while you weigh,** so weigh the mast and the
   BaseTop on their own first: add the mast's weight to the 785 g target, and take the

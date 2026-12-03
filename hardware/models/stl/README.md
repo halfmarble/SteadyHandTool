@@ -7,15 +7,15 @@ list for everything you cannot print.
 | File | What it is |
 | :--- | :--- |
 | `Pillar.stl` | Upright strut — carries the pivot pins the arm swings on |
-| `Spacer.stl` | The "fat" spacer, ⌀10.8 body on a ⌀8 spigot. One per bearing set |
-| `SpacerSmall.stl` | The "thin" spacer, same three diameters. One per bearing set |
-| `Stopper.stl` | Split clamp collar for an 8 mm rod, M3 cross screw |
-| `Aligner.stl` | Horizontal stop |
+| `SpacerFat.stl` | The "fat" spacer, ⌀10.8 body on a ⌀8 spigot. One per bearing set |
+| `SpacerThin.stl` | The "thin" spacer, same three diameters. One per bearing set |
+| `StopperV.stl` | Split clamp collar for an 8 mm rod, M3 cross screw |
+| `AlignerH.stl` | Horizontal stop |
 | `InterfaceRing.stl` | The ring the tool head couples to, with a knurled band round its neck, a knurled rim and a plain curved flare under the rim (Step 11) |
-| `PlateSteadyHandTool.stl` | Name plate (Optional Step 13) |
-| `PlateHalfLogoMarble.stl` | Logo plate (Optional Step 13) |
+| `Plate_STEADY_HAND_TOOL.stl` | Name plate (Optional Step 13) |
+| `Plate_HALFMARBLE_logo.stl` | Logo plate (Optional Step 13) |
 | `InterfaceTweezers.stl` | Tweezer head |
-| `InterfaceManualVacuumPen.stl` | Manual vacuum pen head |
+| `InterfaceVacuumPen.stl` | Manual vacuum pen head |
 | `InterfaceTemplate.stl` | The blank — start your own tool head from this one |
 | `MagnetPusherNBody.stl`, `MagnetPusherNLetterFront.stl`, `MagnetPusherNLetterBack.stl` | The **N** magnet pusher: body and its two inlay letters (red). Seats magnets north face out — base pockets, ring bottom faces, the cage dock |
 | `MagnetPusherSBody.stl`, `MagnetPusherSLetterFront.stl`, `MagnetPusherSLetterBack.stl` | The **S** magnet pusher: body and its two inlay letters (blue). Seats magnets south face out — tool heads, ring top faces |

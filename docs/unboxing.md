@@ -28,6 +28,7 @@ assembled in sub-assemblies. If you are building the tool from printed parts, us
 - [ ] Rods, 4, all the same (300 mm long, 8 mm)
 - [ ] Tweezers, with the tip cap on
 - [ ] Fastener bag, with spares: 2 M3x16 bolts, 2 M3x8 bolts, 4 M3 nuts
+- [ ] Manual vacuum pen
 - [ ] 2.5 mm hex key
 - [ ] Unboxing card, thank-you note and magnet safety card, on top of the foam under the bubble wrap. The unboxing card's back has a QR code that writes to feedback@halfmarble.com
 

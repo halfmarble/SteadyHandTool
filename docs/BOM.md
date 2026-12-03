@@ -48,8 +48,8 @@ printed parts are in the [print list](print.md).
 | Vertical cage, bottom | 1 | – | 3 | – | 6 |
 | Vertical cage, middle | 1 | – | 3 | 3 | – |
 | Vertical cage, top | 1 | – | 3 | – | – |
-| Aligner (horizontal stop) | 1 | – | 2 | 2 | 6 |
-| Stopper (vertical stop) | 1 | – | 1 | 1 | 6 |
+| AlignerH (horizontal stop) | 1 | – | 2 | 2 | 6 |
+| StopperV (vertical stop) | 1 | – | 1 | 1 | 6 |
 | Interface ring | 1 | – | 2 | 2 | 12 |
 | Tool head (tweezers) | 1 | 2 | – | 2 | 6 |
 | Tool head (vacuum pen) | 1 | – | – | – | 6 |
@@ -64,8 +64,8 @@ printed parts are in the [print list](print.md).
   their own thread in the pillars and take no nut.
 - The 3 M3x16 of the **Vertical cage, top** go in from that part and pass into the
   **Vertical cage, middle**, where their nuts sit.
-- The M3x16 and nut of the **Base** close the rod clamp inside the **BaseCup** on the vertical
-  mast. Tighten it before any shot goes into the open BaseCup; the clamp ends up under the shot.
+- The M3x16 and nut of the **Base** close the rod clamp inside the **BaseBottom** on the vertical
+  mast. Tighten it before any shot goes into the open BaseBottom; the clamp ends up under the shot.
   See [Step 1 of the assembly guide](assembly-guide.md#step-1-base).
 - The M3x8 and their nuts clamp the tweezers. A vacuum-pen or template head takes none.
 - The interface ring stays on the tool; the tool heads come off it.

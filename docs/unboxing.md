@@ -19,7 +19,8 @@ assembled in sub-assemblies. If you are building the tool from printed parts, us
 
 - [ ] Base (filled, closed, taped)
 - [ ] Vertical cage, assembled
-- [ ] Horizontal cage pair, one block, with its two centre set bolts loose
+- [ ] Horizontal cage pair, one block, with its two centre set bolts loose and its end plates off
+- [ ] End plates, 2 (name and logo), in the fastener bag
 - [ ] Grip ring (interface ring)
 - [ ] Tweezers head
 - [ ] Weight cups, 2, empty, lids on
@@ -27,7 +28,7 @@ assembled in sub-assemblies. If you are building the tool from printed parts, us
 - [ ] StopperV (vertical stop)
 - [ ] Rods, 4, all the same (300 mm long, 8 mm)
 - [ ] Tweezers, with the tip cap on
-- [ ] Fastener bag, with spares: 2 M3x16 bolts, 2 M3x8 bolts, 4 M3 nuts
+- [ ] Fastener bag, with the 2 end plates and spares: 2 M3x16 bolts, 2 M3x8 bolts, 4 M3 nuts
 - [ ] Manual vacuum pen
 - [ ] 2.5 mm hex key
 - [ ] Unboxing card, thank-you note and magnet safety card, on top of the foam under the bubble wrap. The unboxing card's back has a QR code that writes to feedback@halfmarble.com
@@ -50,6 +51,7 @@ Lift each part out by its finger notch. Keep the box and foam: they repack the k
 * Slide the horizontal cage pair down over the mast until the mast's top is level with the top of the
   pair's base block (about 15 mm in). Nothing stops it there: line it up by eye.
 * Tighten its two centre set bolts with the 2.5 mm key.
+* Only then push the two end plates onto the ends of the pair (three pegs each). With a plate on, the key cannot reach that set bolt.
 
 ### Step 3: The arm
 
@@ -69,7 +71,7 @@ Lift each part out by its finger notch. Keep the box and foam: they repack the k
 ![Fig. U4, the tool column: tool rod, StopperV, grip ring, tweezers head and tweezers](illustrations/fig_u4_tool.png)
 
 * Pass the last rod down through the vertical cage's bearings.
-* Fit the StopperV (vertical stop) on the rod's top end and tighten its 1 bolt. Do this first, so the
+* Fit the StopperV on the rod's top end and tighten its 1 bolt. Do this first, so the
   rod cannot drop through the cage.
 * Slide the grip ring (interface ring) onto the rod's lower end until the rod runs right through it and its end
   is flush with the ring's bottom face, and tighten its 2 bolts. The rod must not stand proud of that
@@ -87,7 +89,7 @@ Lift each part out by its finger notch. Keep the box and foam: they repack the k
   shot as for the base (see the [BOM](BOM.md)), and screw the lid on.
 * Set the cup on the StopperV, on its magnets, to add weight to the tool column. Lift it off to
   remove it.
-* With the weight cup on the vertical stop (even empty), or when you press down on the tool, draw the
+* With the weight cup on the StopperV (even empty), or when you press down on the tool, draw the
   arm in from full extension first.
 
 ### Step 7: Check

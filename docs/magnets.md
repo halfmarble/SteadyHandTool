@@ -155,9 +155,9 @@ it presents S either way. Rule of thumb: **fixed side → N pusher, removable si
 | | | **54** | | | | |
 
 The magnets are ⌀4 × 2 mm neodymium throughout. The arrays above take 54: 24 in the base, 12 in the two
-tool heads, 12 in the interface ring and 6 in the vertical cage. The aligner, the stopper and the two
+tool heads, 12 in the interface ring and 6 in the vertical cage. The aligner, the StopperV (vertical stop) and the two
 weight cups take six each, 24 more, so one tool takes 78 (the [BOM](BOM.md)). The published aligner
-and stopper have no seats yet: their seated versions and the weight cups come with the next release,
+and StopperV have no seats yet: their seated versions and the weight cups come with the next release,
 and this guide will add their arrays then.
 
 ![Fig. 2, the arrays and one seat](illustrations/fig_2_seat.png)

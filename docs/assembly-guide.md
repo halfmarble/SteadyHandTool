@@ -87,9 +87,9 @@ Buy a couple of spares of each. They are small, they cost cents, and one will fi
 * **Parts:** 2x M3x16 bolts and 2x M3 nuts.
 * Assemble and slide the stop onto the horizontal rods.
 
-### Step 10: Vertical Stop
+### Step 10: StopperV (vertical stop)
 * **Parts:** 1x M3x16 bolt and 1x M3 nut.
-* Install the stop onto the vertical rod to limit the tool's travel.
+* Install the StopperV onto the vertical rod to limit the tool's travel.
 
 ### Step 11: Interface Ring
 * **Parts:** 2x M3x16 bolts and 2x M3 nuts.
@@ -106,6 +106,7 @@ Buy a couple of spares of each. They are small, they cost cents, and one will fi
 
 ### Optional Step 13: Branding
 * Install the **Steady Hand Tool** and **halfmarble** logo plates into their designated slots.
+* Fit them only after the horizontal cage pair is on the mast and its two centre set bolts are tight: with a plate on, the 2.5 mm key cannot reach that bolt.
 
 ![Fig. 17, name plate and logo plate](illustrations/fig_17_plates.png)
 

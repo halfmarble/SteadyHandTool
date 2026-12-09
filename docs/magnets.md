@@ -152,13 +152,14 @@ it presents S either way. Rule of thumb: **fixed side → N pusher, removable si
 | Interface ring, bottom face | 6 | 1 × 6 = 6 | **N** (down) | ⌀18 mm bolt circle, 60° apart | N (red) | [Fig. 9](illustrations/fig_9_ring_bottom.png) |
 | Interface ring, top face | 6 | 1 × 6 = 6 | **S** (up) | ⌀18 mm bolt circle, 60° apart | S (blue) | [Fig. 10](illustrations/fig_10_ring_top.png) |
 | Vertical cage dock | 6 | 1 × 6 = 6 | **N** (down) | ⌀18 mm bolt circle, 60° apart | N (red) | [Fig. 11](illustrations/fig_11_dock.png) |
-| | | **54** | | | | |
+| AlignerH, socket floor | 6 | 1 × 6 = 6 | **N** (up) | ⌀18 mm bolt circle, 60° apart | N (red) | – |
+| StopperV, top face | 6 | 1 × 6 = 6 | **N** (up) | ⌀18 mm bolt circle, 60° apart | N (red) | – |
+| | | **66** | | | | |
 
-The magnets are ⌀4 × 2 mm neodymium throughout. The arrays above take 54: 24 in the base, 12 in the two
-tool heads, 12 in the interface ring and 6 in the vertical cage. The aligner, the StopperV (vertical stop) and the two
-weight cups take six each, 24 more, so one tool takes 78 (the [BOM](BOM.md)). The published aligner
-and StopperV have no seats yet: their seated versions and the weight cups come with the next release,
-and this guide will add their arrays then.
+The magnets are ⌀4 × 2 mm neodymium throughout. The arrays above take 66: 24 in the base, 12 in the two
+tool heads, 12 in the interface ring, 6 in the vertical cage, 6 in the aligner and 6 in the StopperV (vertical stop).
+The two weight cups take six each, 12 more, so one tool takes 78 (the [BOM](BOM.md)). The weight cups
+come with the next release, and this guide will add their array then.
 
 ![Fig. 2, the arrays and one seat](illustrations/fig_2_seat.png)
 
@@ -190,7 +191,7 @@ on a pusher is the pole that the magnet it seats leaves facing out.**
 
 | Pusher | Letters | Use it for |
 | :--- | :--- | :--- |
-| **N** | red | The fixed side, which presents North: the base's tool pockets, the interface ring's **bottom** face (the end of the narrow neck), the vertical cage dock |
+| **N** | red | The fixed side, which presents North: the base's tool pockets, the interface ring's **bottom** face (the end of the narrow neck), the vertical cage dock, the AlignerH socket, the StopperV top face |
 | **S** | blue | The removable side, which presents South: every tool head, the interface ring's **top** face (the wide flange face) |
 
 ### Why a pusher cannot seat a magnet the wrong way
@@ -291,7 +292,7 @@ after.
 ### With the pushers: work by pole, not by part
 
 1. **One pusher on the bench at a time.** An N session fills every N array of the batch (base
-   pockets, ring bottom faces, the dock) while the S pusher stays in its drawer. Then an S session
+   pockets, ring bottom faces, the dock, the aligner socket, the stopper top) while the S pusher stays in its drawer. Then an S session
    (tool heads, ring top faces) with the N pusher put away. **Start with the N session.**
 2. **Gauge the seats before the first magnet**, on every part of the batch: one seat on each face,
    as section 5, step 1 says. On the vertical cage dock, where the depth rod may not fit beside

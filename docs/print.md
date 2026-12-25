@@ -12,12 +12,14 @@ fastener counts are in the [assembly guide](assembly-guide.md#-preparation-faste
 - **Tool heads.** Two: one tweezers head and one vacuum-pen head. The base's four pockets hold
   whichever is not on the ring. A head of your own can be made from `InterfaceTemplate.stl`.
   Every head has to follow the [magnets guide](magnets.md).
-- **Interface ring.** One. It stays on the tool; the heads come off it.
+- **Interface ring.** One. It stays on the tool; the heads come off it. Turn it over in your slicer
+  before you print it: the file stands on the narrow neck, and it needs far less support with the
+  wide rim's flat face on the bed.
 - **Weight cups.** Two, each with its screw-on lid.
 - **Optional.** The adapter for the third-party PixelPump pen in `hardware/models/3rdParty/` is
   not counted above.
 - **On funding** parts are not in this repository yet. Every 3D model is published when the
-  campaign funds.
+  campaign funds. Print plates come on funding too.
 
 The published parts in Fig. 20 are in [`hardware/models/stl/`](../hardware/models/stl/).
 
@@ -32,10 +34,14 @@ These are printed once to fit the magnets. They are not part of the tool. Use th
   your printer makes seats that grip the magnets: see
   [the hole size on your printer](magnets.md#1-dial-in-your-printer-first-the-two-magnet-coupons).
 - **Letters.** They are for a two-colour print. On a single-colour printer, print each body alone
-  (step 1 of [making the pushers](magnets.md#making-the-pushers)).
+  (step 1 of [making the pushers](magnets.md#making-the-pushers)). The magnet reference has two
+  colours of letters; [the checks](magnets.md#7-the-checks) say how to print it in one.
 - **Magnet rig.** Optional, for the base's tool pockets only, and not yet used on a printed base.
   Fit the puck to your pocket before you print it: see the
   [magnet rig](magnets.md#91-fit-the-puck-to-your-pocket).
+- **Magnet reference.** Optional, and not in Fig. 21: a small cylinder with a magnet in each end,
+  to check which way round a seated magnet is ([the checks](magnets.md#7-the-checks)). Print it
+  standing on one end. Not yet printed or tried.
 - **Without the pushers**, print one sleeve, loose, to press the magnets in from the stack, or
   use a rod about 3 mm across.
 

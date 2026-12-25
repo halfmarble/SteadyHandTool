@@ -53,24 +53,25 @@ Steady Hand Tool is a manual SMD (Surface Mount Device) assembly stabilizer desi
 > [!TIP]
 > **Got the kit?** Start with [From the Box](https://github.com/halfmarble/SteadyHandTool/blob/main/docs/unboxing.md).
 >
-> **Looking to build it?** Check out our [Assembly Guide](https://github.com/halfmarble/SteadyHandTool/blob/main/docs/assembly-guide.md) for step-by-step instructions.
+> **Looking to build it?** Check out our [Assembly Guide](https://github.com/halfmarble/SteadyHandTool/blob/main/docs/assembly-guide.md) for step-by-step instructions. It uses many small, strong magnets: read [magnet safety](https://github.com/halfmarble/SteadyHandTool/blob/main/docs/magnets.md#magnet-safety) first.
 
 ## 📂 Repository Structure
 
 ```
-steady-hand-tool/
+SteadyHandTool/
 ├── hardware/
 │   └── models/
 │       ├── stl/            # Printable parts and tool-head adapters
 │       ├── 3rdParty/       # Adapters for third-party tools (PixelPump)
-│       └── 3mf/            # Print plates — orientation and slicer settings, not geometry
+│       └── 3mf/            # The third-party vacuum pen; print plates for the tool come on funding
 ├── docs/
 │   ├── assembly-guide.md   # Step-by-step build instructions
 │   ├── BOM.md              # Bill of Materials (the "Shopping List")
 │   ├── illustrations/      # Assembly and magnet seating illustrations
 │   ├── images/             # Photos of the parts you buy (BOM)
 │   ├── magnets.md          # Magnet polarity, seating and the optional rig
-│   └── print.md            # What to print, and how
+│   ├── print.md            # What to print, and how
+│   └── unboxing.md         # From the box: first steps with the kit
 ├── media/                  # The animation and the illustration on this page
 ├── LICENSE                 # CERN-OHL-S-2.0 License text
 └── README.md               # This file
@@ -84,7 +85,7 @@ steady-hand-tool/
 
 | Part | Status | Notes |
 | :--- | :--- | :--- |
-| `Pillar.stl` | ✅ Published | Upright strut — carries the pivot pins the arm swings on |
+| `Pillar.stl` | ✅ Published | Upright of the vertical cage, three per tool; each carries two of the bearing sets the tool rod runs on |
 | `SpacerFat.stl` | ✅ Published | The "fat" spacer — ⌀10.8 body on a ⌀8 spigot. One per bearing set (14 sets) |
 | `SpacerThin.stl` | ✅ Published | The "thin" spacer, same three diameters. One per bearing set |
 | `StopperV.stl` | ✅ Published | Split clamp collar for an 8 mm rod, M3 cross screw |
@@ -94,6 +95,7 @@ steady-hand-tool/
 | `Plate_HALFMARBLE_logo.stl` | ✅ Published | Logo plate (Optional Step 13) |
 | `InterfaceTweezers.stl`, `InterfaceVacuumPen.stl`, `InterfaceTemplate.stl` | ✅ Published | Tool heads. `InterfaceTemplate` is the blank to start your own from |
 | `MagnetPusherNBody.stl` and its two letters, `MagnetPusherSBody.stl` and its two letters, `MagnetPusherSleeve.stl` | ✅ Published | The two magnet pushers, N and S, and a tip sleeve for each: they seat each magnet with the right pole facing out ([magnets guide](docs/magnets.md)) |
+| `MagnetReference.stl` and its two letters | ✅ Published | A small cylinder with a magnet in each end, marked N and S: hold an end near a seated magnet to check which way round it is. Not yet printed or tried ([the checks](docs/magnets.md#7-the-checks)) |
 | `MagnetCouponMouthUp.stl`, `MagnetCouponMouthDown.stl` | ✅ Published | The two magnet coupons: print them first to check that your printer makes magnet seats that grip ([how to read them](docs/magnets.md#1-dial-in-your-printer-first-the-two-magnet-coupons)) |
 | `MagnetRigPuck.stl`, `MagnetRigPusher.stl`, `MagnetRigCap.stl` | ✅ Published | The magnet rig: an optional guide for seating the base's tool-pocket magnets, not yet used on a printed base ([how to use it](docs/magnets.md#9-the-magnet-rig-the-bases-tool-pockets-guided)) |
 | Horizontal cage | ⏳ On funding | Assembly guide, Steps 5–6 |

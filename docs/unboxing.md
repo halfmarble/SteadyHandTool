@@ -29,7 +29,9 @@ assembled in sub-assemblies. If you are building the tool from printed parts, us
 - [ ] Rods, 4, all the same (300 mm long, 8 mm)
 - [ ] Tweezers, with the tip cap on
 - [ ] Fastener bag, with the 2 end plates and spares: 2 M3x16 bolts, 2 M3x8 bolts, 4 M3 nuts
-- [ ] Manual vacuum pen
+- [ ] Manual vacuum pen (use it by hand: the box holds no head for it; you can print
+  [InterfaceVacuumPen.stl](../hardware/models/stl/InterfaceVacuumPen.stl) and fit its six magnets,
+  which are not in the box, by the [magnets guide](magnets.md))
 - [ ] 2.5 mm hex key
 - [ ] Unboxing card, thank-you note and magnet safety card, on top of the foam under the bubble wrap. The unboxing card's back has a QR code that writes to feedback@halfmarble.com
 
@@ -71,8 +73,9 @@ Lift each part out by its finger notch. Keep the box and foam: they repack the k
 ![Fig. U4, the tool column: tool rod, StopperV, grip ring, tweezers head and tweezers](illustrations/fig_u4_tool.png)
 
 * Pass the last rod down through the vertical cage's bearings.
-* Fit the StopperV on the rod's top end and tighten its 1 bolt. Do this first, so the
-  rod cannot drop through the cage.
+* Fit the StopperV on the rod's top end, its magnets facing up and the rod end flush with its top face or
+  just below it, and tighten its 1 bolt. Do this first, so the rod cannot drop through the cage. A rod that stands proud of that
+  face holds the weight cup off the magnets.
 * Slide the grip ring (interface ring) onto the rod's lower end until the rod runs right through it and its end
   is flush with the ring's bottom face, and tighten its 2 bolts. The rod must not stand proud of that
   face, or the tweezers head will not seat.
@@ -105,7 +108,8 @@ The tool and its parts hold many strong magnets.
 
 * Keep them away from children and pets. If a magnet is swallowed, get medical help at once.
 * Keep them away from implanted electronic devices such as pacemakers and neurostimulators, and
-  follow the device maker's guidance.
+  follow the device maker's guidance. If you have such a device, ask your doctor before you handle
+  or use the tool.
 * Keep them away from bank cards and screens.
 
 ---

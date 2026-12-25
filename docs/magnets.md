@@ -14,6 +14,21 @@ read sections 2 and 3, then section 4 or the stack method in section 6, then sec
 whole kit, or your first build, follow section 10 in its order. After that, every batch is
 section 6, the N session first, then section 7.
 
+## Magnet safety
+
+You will be handling dozens of small, strong, loose magnets. Read this before you open the pack.
+
+- **Keep them away from children and pets.** If a magnet is swallowed, get medical help at once; do
+  not wait for symptoms. Two or more swallowed magnets, or a magnet and another piece of metal
+  such as a steel ball, can pull together inside the body and cause serious injury.
+- **Keep them away from implanted electronic devices** such as pacemakers and neurostimulators, and
+  follow the device maker's guidance. If you have such a device, ask your doctor before you handle
+  the magnets or use the finished tool.
+- Bring them together slowly, and do not pry them out of their seats: they can pinch skin and chip,
+  and the pieces are sharp.
+- Count the magnets before and after each session, and find any that are missing.
+- Keep them away from bank cards and screens.
+
 ## 1. Dial in your printer first: the two magnet coupons
 
 Every magnet seat on the tool is drawn ⌀4.00 mm for a ⌀4 mm magnet, and the magnet is held by a
@@ -41,8 +56,11 @@ floor.
 
 ![The two magnet coupons: both plates seen from the open side, and one seat of each cut through](illustrations/fig_coupons.png)
 
-Together they test both ways a seat can print, which should carry over to the parts: check it on
-one tool head and one interface ring before you print the rest (below). The parts' seats are drawn
+Together they test seats that open upward and seats that open on the bed, which should carry over to
+the parts: check it on
+one tool head and one interface ring before you print the rest (below). AlignerH's seats print
+lying on their side, which neither plate tests, so they may grip differently; and a magnet cannot be
+pushed back out of them (sections 3 and 7). The parts' seats are drawn
 ⌀4.00 mm, the size chosen from these coupons on our printer, with the slicer's automatic hole
 compensation turned off: the tightest seat a magnet still went into.
 
@@ -94,7 +112,8 @@ rule: half its difference from `00`.
   −0.15 mm.
 - **Check on the parts.** The setting changes every hole of the part it is set on, so print one
   tool head and one interface ring first: check that the head still seats on the ring, and fit a
-  magnet into a seat on each face of the ring. Bambu Studio applies no hole compensation to an
+  magnet into a seat on each face of the ring, in two seats that are not opposite each other (section 3),
+  then push both out again with a pin. Bambu Studio applies no hole compensation to an
   object painted in more than one colour.
 - **Other slicers.** Only the Bambu Studio and OrcaSlicer settings are described here. Another
   slicer may have a setting that changes holes alone (Cura's Hole Horizontal Expansion is one), but
@@ -117,13 +136,15 @@ another.
 
 > **Fixed parts present NORTH. Removable parts present SOUTH.**
 
-Every magnetic joint in the tool has a fixed side and a removable side:
+Every joint that takes a tool head or the interface ring has a fixed side and a removable side:
 
 | Joint | Fixed side, presents **North** | Removable side, presents **South** |
 | :--- | :--- | :--- |
 | Tool head in the base | Base tool pocket, facing up | Tool head |
 | Tool head on the carriage | Interface ring, bottom face, facing down | Tool head |
 | Interface ring at the vertical cage | Vertical cage dock, facing down | Interface ring, top face, facing up |
+
+The AlignerH socket and the StopperV's top face present North too.
 
 **Every magnet in a single array shares the same pole.** There is no alternating pattern and no
 keyed position. Any rotation seats correctly.
@@ -163,6 +184,9 @@ come with the next release, and this guide will add their array then.
 
 ![Fig. 2, the arrays and one seat](illustrations/fig_2_seat.png)
 
+The pin shown in Fig. 2 cannot be used in a filled base, nor in the two places named at the end of this
+section.
+
 Every magnet seat on the tool's parts is ⌀4.00 mm and 2.1 mm deep, built for a ⌀4 × 2 mm magnet:
 a magnet that bottoms in a seat has its face 0.1 mm below the part's face. Pushed with the pusher's
 flat sleeve (section 4), it stops flush with the face, 0.1 mm above the seat floor, and the press
@@ -177,6 +201,17 @@ there, check the magnets instead (section 7).
 The small hole under each seat is air relief — it lets a magnet press home instead of riding on
 trapped air. Its size differs from part to part. In the base it is not a through-hole to the
 outside.
+
+**In two places a magnet that goes in the wrong way round cannot be pushed out with a pin:**
+
+- **AlignerH.** It has no such holes: its six seats are closed behind. Fill it last of the parts that
+  present North, and press slowly.
+- **The face of the interface ring you fill second.** The ring's two faces share the same six holes, so
+  once the first face is full its magnets block the way to the second's. The first face's magnets can
+  be pushed out only while the seats opposite them are empty.
+
+Before you fill the ring's second face, check the pole of all six magnets in the first. Check each
+magnet of AlignerH, and of the ring's second face, as section 7 says before the next one goes in.
 
 ## 4. The two magnet pushers
 
@@ -256,7 +291,9 @@ after.
 1. **Check your printer's seats first.** Before you print the parts that hold magnets, print the
    two magnet coupons and set your hole size as section 1 says. Then, on every part, check one
    seat on each face with a caliper's depth rod before any magnet goes in: 2.1 mm, as
-   section 3 describes, and clear a shallow seat to 2.1 mm with a 4 mm drill turned by hand.
+   section 3 describes, and clear a shallow seat to 2.1 mm with a 4 mm drill turned by hand. On
+   AlignerH and on both faces of the ring check all six seats: a magnet may not come back out of one
+   that is too shallow (section 3).
 2. **Check the compass.** Away from steel, magnets and the bench, its needle must point north and
    agree with a second reference that does not use a needle (a phone's compass app, or a landmark
    you know is to the north). A needle that points south is reversed: do not use that compass.
@@ -270,14 +307,18 @@ after.
    and the compass disagree, stop, check the compass against north again (step 2) and check both
    tips again. If both still check, the tester's convention is the reverse of this guide's: do
    not use it.
-5. **Prove your pole check**, whether it is the tester or the compass: in a spare tool head, seat
-   five magnets with the S pusher and one the wrong way up (pick it up on the tip, pull it off,
+5. **Prove your pole check**, whether it is the tester, the compass or the magnet reference (section 7): in a tool head (one of the
+   tool's own will do), seat five magnets with the S pusher and one the wrong way up (pick it up on the tip, pull it off,
    turn it over, press it in with a non-magnetic rod). Checking one magnet at a time, as
    section 7 does, your check must single out the odd one at every seat you try it in. A check
    that cannot is not used: a compass whose needle the neighbouring magnets swing is no proof of
-   one magnet's pole. Then push the reversed magnet out through its air-relief hole with a pin.
-6. **Make three masters** with the pushers, checking every magnet, and keep them apart from the
-   parts that go into kits:
+   one magnet's pole. Then push the reversed magnet out through its air-relief hole with a pin and
+   seat it the right way up.
+6. **Building one tool? Skip this step and make no masters.** Use the tool's own parts instead: once
+   every magnet in one tool head, the ring and the vertical cage dock has passed the pole check, they
+   stand in for the master head, the master ring and the master dock wherever this guide names one.
+   **For several kits, make three masters** with the pushers, checking every magnet, and keep them
+   apart from the parts that go into kits. They take 24 magnets on top of the kits':
    - **Master head**: one tool head, S pusher, 6 of 6 S, marked "MASTER" in blue.
    - **Master ring**: one ring, bottom face with the N pusher (6 of 6 N) and top face with the S
      pusher (6 of 6 S), marked "MASTER" in red on the bottom face and in blue on the top.
@@ -292,11 +333,12 @@ after.
 ### With the pushers: work by pole, not by part
 
 1. **One pusher on the bench at a time.** An N session fills every N array of the batch (base
-   pockets, ring bottom faces, the dock, the aligner socket, the stopper top) while the S pusher stays in its drawer. Then an S session
+   pockets, ring bottom faces, the dock, the StopperV top face, and the AlignerH socket last) while the S pusher stays in its drawer. Then an S session
    (tool heads, ring top faces) with the N pusher put away. **Start with the N session.**
 2. **Gauge the seats before the first magnet**, on every part of the batch: one seat on each face,
    as section 5, step 1 says. On the vertical cage dock, where the depth rod may not fit beside
-   the air-relief hole, check the depth of its magnets instead (section 7).
+   the air-relief hole, check the depth of its magnets instead (section 7). On AlignerH and
+   on both faces of the ring gauge all six.
 3. **Parts by pole:** the session's parts sit on a tray labelled with that pole, and a part leaves
    the tray only after its checks (section 7).
 4. **Rings: check which face is up before the first magnet**: the end of the narrow neck in an N
@@ -313,23 +355,72 @@ after.
 ### Without the pushers: from the stack
 
 Neodymium magnets ship as a stack, uniformly polarised. **Do not separate the stack and sort the
-magnets.** Slide one magnet off the end of the stack at a time, drop it straight into its seat
+magnets.**
+
+**First find the stack's north end.** Check that the compass points north with nothing magnetic near
+(section 5, step 2). Then bring one end of the stack in slowly from the side of the needle, from
+about 10 cm away, and stop as soon as the needle moves. The end that **pushes away** the needle's
+marked (north-seeking) end is **north**; the other end must pull it in. Mark the north end with a
+paint marker, and check the compass against north again. If the marked magnet is used up, mark the
+new end of the stack: it is north too.
+
+**Then hold the stack upright over the part, the right way up:**
+
+- for a part that presents **North** (section 3), the north end **up**, away from the part;
+- for a part that presents **South**, the north end **down**, towards the part.
+
+Slide one magnet at a time off the lower end of the stack, drop it straight into its seat
 without turning it over, and press it down with something non-magnetic: a spare flat
 sleeve, printed loose and held in the fingers (its plate stops on the face and leaves the magnet
 flush), or a wooden or plastic rod narrower than the seat, about 3 mm across, which can push it to
-the seat floor, 0.1 mm below the face. Every magnet then lands the same way round, and you only have to verify the array
-once rather than six times.
+the seat floor, 0.1 mm below the face. Every magnet then lands the same way round. Check the first one's pole (section 7)
+before you go on; after it you only have to verify the array once rather than six times. The exceptions are
+the base, AlignerH and the ring: check each of their magnets (section 7).
 
 If a magnet flips itself as it approaches the seat, it was already attracted to a neighbour in
 the wrong orientation — take it out and start that seat again.
 
 ## 7. The checks
 
-**With a compass.** A compass needle's marked, north-seeking end is a magnetic *north* pole, so it
-is attracted to a magnet's *south* pole. Hold the compass over one seated magnet of the array:
+**With the magnet reference.** A small printed cylinder, ⌀10 × 30 mm, with one magnet in each end:
+north faces out at the end by the letter **N**, south at the end by the letter **S**. Use the end with
+the letter of the pole the part presents, bring it straight towards one seated magnet, and feel
+which way it goes. Like poles push apart, so **a right magnet always pushes the reference away**:
 
-- On a part that presents **North** (a base pocket, the ring's bottom face, the cage dock), the
-  marked end should be **pushed away**. If it is pulled in, the array is inverted.
+| The part presents | Use this end | A right magnet | A reversed magnet |
+| :--- | :--- | :--- | :--- |
+| North (base pocket, ring bottom face, cage dock, AlignerH, StopperV) | **N** | pushes it away | pulls it in |
+| South (tool head, ring top face) | **S** | pushes it away | pulls it in |
+
+Stop before they touch: two magnets that meet may hold hard enough to lift one back out of its seat.
+Note that the letter means something else on a pusher (section 4): there it names what the pusher
+leaves behind, and here the pole on that end itself.
+
+**Making it.** Print [`MagnetReference.stl`](../hardware/models/stl/MagnetReference.stl) standing on
+one end, and mark the recessed letters with red (N) and blue (S) paint. You can instead load its two
+letter files as parts of the same object and print in three colours, but then the printer changes
+colour on every letter layer, about 70 times. Fill its two seats from the stack (section 6), **one at
+a time, and check each with the compass before you fill the next**: once both are in, neither can be
+pushed out with a pin.
+
+1. Fill the **N** end with the stack's north end up. Check it: it must push the compass needle's
+   marked end away.
+2. Turn the cylinder over and the stack with it (north end down), and fill the **S** end. Check it: it
+   must pull the marked end in.
+
+It takes two of the spare magnets. It has not yet been printed or tried: prove it first, as
+section 5, step 5 says.
+
+**With a compass.** A compass needle's marked, north-seeking end is a magnetic *north* pole, so it
+is attracted to a magnet's *south* pole. Check that the needle points north. Turn the part so that
+the face with the magnets points at the side of the needle, as the pusher tip does in section 4,
+bring it in slowly from about 10 cm away towards one seated magnet of the array, and stop as soon
+as the needle moves (neighbouring magnets can swing it too). If the part has to stay magnet face up,
+keep the compass a little above that face, never level with it or below it: there the needle reads
+the wrong way round. Check north again afterwards.
+
+- On a part that presents **North** (a base pocket, the ring's bottom face, the cage dock, the
+  AlignerH socket, the StopperV's top face), the marked end should be **pushed away**. If it is pulled in, the array is inverted.
 - On a part that presents **South** (a tool head, the ring's top face), the marked end should be
   **pulled in**. If it is pushed away, the array is inverted.
 
@@ -338,11 +429,11 @@ bottom of an interface ring. If it snaps flat and stays put at every rotation, t
 correct. If it pushes away or sits proud on one side, the array is inverted.
 
 For a single part, both methods put every magnet of an array in the same way round, so one check
-settles the array, as long as no magnet was put back by hand. **When you fill a whole kit, check
+settles the array, as long as no magnet was put back by hand (the base, AlignerH and the ring excepted, below). **When you fill a whole kit, check
 more than that**, for each array, before the part leaves the tray:
 
 - **Every magnet's pole**, not one per array, one magnet at a time, with the check you proved in
-  section 5, step 5 (the tester, or the compass held as above). This is the check that finds one
+  section 5, step 5 (the tester, the magnet reference, or the compass held as above). This is the check that finds one
   reversed magnet among five right ones, the mistake section 11 calls the one worth avoiding.
 - **Against the master that is the array's real mate:** a base pocket or a ring's bottom face (N,
   six seats) must hold the **master head** flat at every 60° step; a tool head (S, six seats) the
@@ -361,6 +452,12 @@ base top's air-relief holes open on its underside, into the shot chamber, so a p
 them while the top is screwed on. If one goes in the wrong way, stop, and do not pry it out from
 the face: with the top unscrewed and the shot cleared from its underside, try pushing it out
 through its air-relief hole with a pin.
+
+**AlignerH and the ring: check every magnet's pole as soon as it is seated**, before the next one goes
+in. No pin can reach a magnet in AlignerH from behind, nor one in the ring once the seat opposite it is
+filled (section 3). In the ring's first face a wrong magnet can still be pushed out: put it right
+before you start the second face. If one goes in the wrong way in AlignerH or in the ring's second
+face, stop, and do not pry it out from the face: print a new part.
 
 **Whole-kit check, last:** each of the two tool heads into every base pocket (8 pairs) and onto the
 ring (2 pairs), and the ring onto the dock (1 pair): each must snap flat at any rotation.
@@ -521,19 +618,24 @@ the air-relief holes from underneath.
 1. Section 5, steps 1 to 3: the coupons and seat depths, the compass, then both pushers made and
    checked.
 2. Section 5, steps 4 and 5: tie the pole tester to the pushers, if you use one, and prove your
-   pole check on a spare tool head.
-3. Section 5, step 6: the masters. They are the first full arrays you fill with the pushers (a
-   tool head, both faces of a ring, a dock): check each as section 7 says, and look for any
+   pole check on a tool head.
+3. The first full arrays you fill with the pushers: a tool head, both faces of the ring, and the
+   vertical cage dock. For one tool these are its own parts; for several kits, the masters (section 5,
+   step 6). Check each as section 7 says, and look for any
    magnet the tip lifted back out of its seat or chipped. If the pushers do that on your parts,
-   fill those parts from the stack instead (section 6).
-4. One base pocket, in an N session, checked as section 7 says against the master head. If you
+   fill those parts from the stack instead (section 6). Finish and check one face of the ring before
+   you start the other (section 3).
+4. One base pocket, in an N session, checked as section 7 says against that tool head. If you
    use the rig, this is its rehearsal (section 9).
-5. Then the rest of the kit, by sections 6 and 7.
+5. Then the rest of the kit, by sections 6 and 7, AlignerH last of the parts that present North.
 
 ## 11. If you get it wrong
 
 A fully inverted array is harmless and reversible — the part simply will not stick, and the
-magnets press out from the relief hole with a pin. A *single* reversed magnet among five correct
+magnets press out from the relief hole with a pin. **There are two exceptions**, where a wrong magnet
+means printing the part again: AlignerH, which has no relief holes, and the interface ring once both
+its faces are filled (section 3). The base's holes open into the shot chamber: unscrew the top and
+clear the shot first (section 7). A *single* reversed magnet among five correct
 ones is the case worth avoiding: the part still holds, but it rocks on the odd magnet and the
 holding force drops noticeably. That is why the whole array shares one pole. There is no phase to
 get right, and a mistake is obvious rather than subtle.
@@ -550,7 +652,8 @@ convention is wrong.
 
 Re-polarising an existing part is straightforward and reversible. Push each magnet out through
 its air-relief hole with a pin, turn it over, and press it back in, down to the seat floor as in
-"Without the pushers" (section 6). There is no adhesive and nothing to damage.
+"Without the pushers" (section 6). There is no adhesive and nothing to damage. AlignerH, which has no
+air-relief holes, and a ring with both faces filled cannot be re-polarised this way: print them again.
 
 ## 13. For tool head designers
 
